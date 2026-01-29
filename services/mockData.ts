@@ -1,5 +1,5 @@
 
-import { LandRecord } from '../types';
+import { LandRecord } from '../types.ts';
 
 const mouzas = ['Mirpur', 'Gulshan', 'Badda', 'Uttara', 'Dhanmondi', 'Savar', 'Tejgaon', 'Banani', 'Motijheel', 'Khilgaon'];
 const names = ['Karim Ahmed', 'Rahim Uddin', 'Abdur Rahman', 'Fatema Begum', 'Nasrin Sultana', 'Jashim Uddin', 'Sultana Razia', 'Mohammad Ali', 'Habibur Rahman', 'Lutfur Nahar'];

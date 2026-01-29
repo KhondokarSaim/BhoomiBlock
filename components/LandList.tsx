@@ -1,6 +1,6 @@
 
 import React from 'react';
-import { LandRecord } from '../types';
+import { LandRecord } from '../types.ts';
 
 interface LandListProps {
   records: LandRecord[];

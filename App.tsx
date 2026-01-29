@@ -1,10 +1,10 @@
 
 import React, { useState, useMemo } from 'react';
-import Header from './components/Header';
-import GasAnalysis from './components/GasAnalysis';
-import SolidityCode from './components/SolidityCode';
-import LandList from './components/LandList';
-import { generateMockRecords } from './services/mockData';
+import Header from './components/Header.tsx';
+import GasAnalysis from './components/GasAnalysis.tsx';
+import SolidityCode from './components/SolidityCode.tsx';
+import LandList from './components/LandList.tsx';
+import { generateMockRecords } from './services/mockData.ts';
 
 type Tab = 'records' | 'contract' | 'gas';
 
